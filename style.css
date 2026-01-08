@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at top left, #1e293b, #020617);
+  font-family: 'Segoe UI', sans-serif;
+  color: #ffffff;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.card-box {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  border-radius: 22px;
+  padding: 50px;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.name {
+  font-size: 46px;
+  font-weight: 800;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #cbd5f5;
+  margin: 15px 0 30px;
+  max-width: 520px;
+}
+
+.section-title {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 24px;
+  color: #e5e7eb;
+}
+
+ul {
+  padding-left: 18px;
+  margin-top: 8px;
+}
+
+ul li {
+  margin-bottom: 6px;
+  color: #c7d2fe;
+}
+
+.cert a {
+  color: #60a5fa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cert a:hover {
+  color: #93c5fd;
+  padding-left: 6px;
+}
+
+.img-box {
+  position: relative;
+  display: inline-block;
+}
+
+.img-box::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #2563eb, #9333ea);
+  filter: blur(28px);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+.profile-img {
+  width: 260px;
+  border-radius: 22px;
+  background: #020617;
+}
+
+@media (max-width: 768px) {
+  .name {
+    font-size: 36px;
+    text-align: center;
+  }
+
+  .tagline {
+    text-align: center;
+  }
+}
